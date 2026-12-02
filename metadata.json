@@ -1,0 +1,6 @@
+{
+  "name": "GramRozgar",
+  "description": "Village employment and skill portal connecting rural job seekers with verified local employers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
